@@ -1,29 +1,61 @@
 <div class="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans">
-
   <!-- HEADER -->
-  <header class="bg-linear-to-r from-indigo-600 to-purple-600 text-white shadow-lg sticky top-0 z-50">
+  <header
+    class="bg-linear-to-r from-indigo-600 to-purple-600 text-white shadow-lg sticky top-0 z-50"
+  >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between py-4">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-lg bg-white/20 flex items-center justify-center backdrop-blur-sm">
-          <img src="/favicon.ico" alt="App Screenshot" class="rounded-2xl w-full h-auto object-cover" />
+        <div
+          class="w-10 h-10 rounded-lg bg-white/20 flex items-center justify-center backdrop-blur-sm"
+        >
+          <img
+            src="/favicon.ico"
+            alt="Drenz NBA2K Updater Logo"
+            class="rounded-2xl w-full h-auto object-cover"
+          />
         </div>
         <div>
-          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Drenz NBA2K Updater</h1>
-          <p class="text-xs text-indigo-100">Automate your Roster Updates</p>
+          <div class="flex items-center gap-2">
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Drenz NBA2K Player Updater</h1>
+            <span class="text-[11px] font-bold bg-white/20 px-2 py-0.5 rounded-full">v3.1.5</span>
+          </div>
+          <p class="text-xs text-indigo-100">
+            Textfile Generator &amp; Direct .ROS Roster Save Editor
+          </p>
         </div>
       </div>
       <div class="hidden sm:flex items-center gap-3">
-        <a href="#pricing"
-          class="bg-white text-indigo-600 font-bold px-6 py-2 rounded-lg hover:bg-indigo-50 transition">
+        <a
+          href="#textfile-generator"
+          class="text-sm font-semibold text-indigo-100 hover:text-white transition px-2"
+        >
+          Textfile Generator
+        </a>
+        <a
+          href="#ros-editor"
+          class="text-sm font-semibold text-indigo-100 hover:text-white transition px-2"
+        >
+          Roster Save Editor
+        </a>
+        <a
+          href="#pricing"
+          class="bg-white text-indigo-600 font-bold px-5 py-2 rounded-lg hover:bg-indigo-50 transition"
+        >
           View Pricing
         </a>
-        <a href="https://github.com/drenzawe/NBA2k20Tools-Updates/releases/latest/download/app-release.apk"
-          class="bg-green-500 text-white font-bold px-6 py-2 rounded-lg hover:bg-green-600 transition flex items-center gap-2">
+        <a
+          href="https://github.com/drenzawe/NBA2k20Tools-Updates/releases/latest/download/app-release.apk"
+          class="bg-green-500 text-white font-bold px-5 py-2 rounded-lg hover:bg-green-600 transition flex items-center gap-2"
+        >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+            />
           </svg>
-          Download App
+          Download Latest
         </a>
       </div>
     </div>
@@ -33,476 +65,812 @@
   <section class="py-16 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
-
         <!-- Text Content -->
         <div>
-          <span
-            class="inline-block py-1 px-3 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-sm font-semibold mb-4">
-            The Automated NBA 2K20 Tool
-          </span>
-          <h2 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-            Stop Manual Updating.<br />
+          <div class="flex flex-wrap items-center gap-2 mb-4">
             <span
-              class="text-transparent bg-clip-text bg-linear-to-r from-indigo-600 to-purple-600 dark:from-indigo-400 dark:to-purple-400">Start
-              Automating.</span>
+              class="inline-block py-1 px-3 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-sm font-semibold"
+            >
+              Two Complete Workflows in One Tool
+            </span>
+            <span
+              class="inline-block py-1 px-3 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold"
+            >
+              v3.1.5 • Textfile Generator + .ROS Save Editor
+            </span>
+          </div>
+
+          <h2 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+            Textfile Generator.<br />
+            <span
+              class="text-transparent bg-clip-text bg-linear-to-r from-indigo-600 to-purple-600 dark:from-indigo-400 dark:to-purple-400"
+              >&amp; Roster Save Editor.</span
+            >
           </h2>
           <p class="text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-            Generate accurate NBA 2K20 attributes, badges, and real Player tendencies for your entire roster in seconds.
-            Export ready-to-use Mod Menu/Game Guardian <strong>.txt</strong> files instantly.
+            Switch seamlessly between <strong>Textfile Generator</strong> for Mod Menu / Game
+            Guardian <strong>.txt</strong> scripts and <strong>Roster Save Editor</strong> for
+            direct <strong>.ROS</strong> save file patching—powered by live NBA stats,
+            auto-tendencies, badges, and era-aware age math.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4">
-            <!-- Primary CTA (Buy) -->
-            <a href="#pricing"
-              class="inline-flex justify-center items-center rounded-lg bg-indigo-600 px-8 py-4 text-base font-bold text-white shadow-lg hover:bg-indigo-700 transition transform hover:-translate-y-1">
+            <a
+              href="#pricing"
+              class="inline-flex justify-center items-center rounded-lg bg-indigo-600 px-8 py-4 text-base font-bold text-white shadow-lg hover:bg-indigo-700 transition transform hover:-translate-y-1"
+            >
               Get Premium Access (₱300)
             </a>
 
-            <!-- Secondary CTA (Download) -->
-            <a href="https://github.com/drenzawe/NBA2k20Tools-Updates/releases/latest/download/app-release.apk"
-              class="inline-flex justify-center items-center rounded-lg border-2 border-green-500 px-8 py-4 text-base font-bold text-green-500 hover:bg-green-50 dark:hover:bg-green-900/30 transition gap-2">
+            <a
+              href="https://github.com/drenzawe/NBA2k20Tools-Updates/releases/latest/download/app-release.apk"
+              class="inline-flex justify-center items-center rounded-lg border-2 border-green-500 px-8 py-4 text-base font-bold text-green-500 hover:bg-green-50 dark:hover:bg-green-900/30 transition gap-2"
+            >
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                />
               </svg>
-              Download APK
+              Download APK (Latest)
             </a>
           </div>
           <p class="text-sm text-gray-500 mt-4 flex items-center gap-2">
             <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-              <path fill-rule="evenodd"
+              <path
+                fill-rule="evenodd"
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                clip-rule="evenodd" />
+                clip-rule="evenodd"
+              />
             </svg>
-            One-time starter fee.
+            Includes Textfile Generator (.txt) &amp; Direct Roster Save Editor (.ROS)
           </p>
         </div>
 
-        <!-- Visual Content (Screenshot Placeholder) -->
+        <!-- Visual Content (Mode Switcher Hero Screenshot) -->
         <div class="relative">
           <div
-            class="absolute inset-0 bg-linear-to-tr from-indigo-500 to-purple-500 rounded-3xl transform rotate-3 scale-105 opacity-30 blur-lg">
-          </div>
+            class="absolute inset-0 bg-linear-to-tr from-indigo-500 to-purple-500 rounded-3xl transform rotate-3 scale-105 opacity-30 blur-lg"
+          ></div>
           <div
-            class="relative bg-white dark:bg-gray-800 p-2 rounded-3xl shadow-2xl border border-gray-200 dark:border-gray-700">
-            <img src="/images/Untitled2.png" alt="App Screenshot" class="rounded-2xl w-full h-auto object-cover" />
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-3xl shadow-2xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/TxtRos.png"
+              alt="Drenz NBA2K Player Updater Mode Switcher: Textfile Generator and Roster Save Editor"
+              class="rounded-2xl w-full h-auto object-cover"
+            />
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ZIG-ZAG FEATURES SECTION -->
-  <section class="py-24 bg-gray-50 dark:bg-gray-900 overflow-hidden">
+  <!-- FUNCTION 1: TEXTFILE GENERATOR -->
+  <section
+    id="textfile-generator"
+    class="py-20 bg-white dark:bg-gray-800/60 border-y border-gray-200 dark:border-gray-700/80"
+  >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
+      <div class="text-center max-w-3xl mx-auto">
+        <span
+          class="inline-block py-1 px-3 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-xs font-bold uppercase tracking-wider mb-3"
+        >
+          Function 1 • Mod Menu &amp; Game Guardian .txt
+        </span>
+        <h3 class="text-3xl sm:text-4xl font-extrabold mb-4">Textfile Generator</h3>
+        <p class="text-lg text-gray-600 dark:text-gray-300">
+          Search any player or fetch an entire team roster to generate ready-to-import
+          <strong>.txt</strong> scripts with live attributes, badges, auto-tendencies, play styles,
+          and age calculation.
+        </p>
+      </div>
 
-      <!-- Feature 1: Team Export -->
+      <!-- Txt 1A: Search & Export Setup -->
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <div class="relative">
-          <div class="absolute inset-0 bg-indigo-500 rounded-3xl transform -rotate-2 scale-105 opacity-20 blur-xl">
-          </div>
           <div
-            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700">
-            <img src="/images/Untitled6.png" alt="Team Roster Export" class="rounded-xl w-full h-auto object-cover" />
+            class="absolute inset-0 bg-indigo-500 rounded-3xl transform -rotate-2 scale-105 opacity-20 blur-xl"
+          ></div>
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Txt4.png"
+              alt="Textfile Generator Setup: Player Name, Loadkey, Game Version, Era, Attributes, Badges & Auto-Tendencies"
+              class="rounded-xl w-full h-auto object-cover"
+            />
           </div>
         </div>
 
         <div>
-          <div
-            class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-indigo-100 dark:bg-indigo-900/50 mb-6">
-            <svg class="w-6 h-6 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor"
-              viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <h3 class="text-3xl font-bold mb-4">Export Entire Teams in Seconds</h3>
+          <h4 class="text-3xl font-bold mb-4">Single-Player Search &amp; Export Controls</h4>
           <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-            Stop editing players one by one. Our custom team parser fetches the full roster, calculates their real-world
-            tendencies, and generates all the <strong>.txt</strong> files instantly.
+            Configure your <strong>Player Name</strong>, <strong>Loadkey</strong>,
+            <strong>Game Version</strong>, <strong>Era</strong>, <strong>Attributes</strong>,
+            <strong>Export Mode</strong>, and <strong>Badge Mode</strong>
+            before searching or fetching a full team.
           </p>
-          <ul class="space-y-3">
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Saves hours of manual editing
+              <span
+                ><strong>Badges &amp; EMOTION Toggle:</strong> Include badges or exclude EMOTION
+                stats cleanly.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Complete roster generation.
+              <span
+                ><strong>Auto-Tendencies &amp; Experimental Tendencies:</strong> Auto-estimate
+                tendencies from NBA stats, with rookie/injured fallback curves when regular-season
+                stats are unavailable.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Updates every player in the team including Attributes, Badges, Tendencies, and more!
+              <span
+                ><strong>Search Player &amp; Fetch Team:</strong> Export one player at a time or
+                pull a full team roster.</span
+              >
             </li>
           </ul>
         </div>
       </div>
 
-      <!-- Feature 2: Real Stats & Tendencies -->
+      <!-- Txt 1B: Player Card, Bio, Balance OVR & Play Style (Txt0.png & Txt1.png) -->
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <div class="order-2 lg:order-1">
-          <div
-            class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-purple-100 dark:bg-purple-900/50 mb-6">
-            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
-              viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-            </svg>
-          </div>
-          <h3 class="text-3xl font-bold mb-4">Real Stats, Real Tendencies</h3>
+          <h4 class="text-3xl font-bold mb-4">Player Bio, Balance OVR &amp; Play Style / Types</h4>
           <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-            Why settle for generic tendencies? We fetch live NBA stats to accurately calculate Shot Tendencies, Drive
-            frequencies, and Post moves. Even rookies get custom tendencies based on special calculation.
+            Review the fetched player summary and 2K20 OVR estimate, toggle
+            <strong>Position</strong>, <strong>Height/Weight</strong>, <strong>Birthday</strong>,
+            and <strong>Years Pro</strong>, calibrate with <strong>Balance OVR</strong>, and set
+            <strong>Play Style</strong>, <strong>Play Initiator</strong>, and
+            <strong>Play Types 1–4</strong>.
           </p>
-          <ul class="space-y-3">
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Live stat-to-tendency conversion
+              <span
+                ><strong>Era-Aware Birthday &amp; Age:</strong> Supports
+                <code>2019 Default</code> and modern era offsets with live age display.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Auto-calculated from real-world stats — no manual guessing.
+              <span
+                ><strong>Auto or Custom Play Roles:</strong> Let auto-detection assign Play Style,
+                Initiator, and Play Types 1–4 or pick overrides manually.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+          </ul>
+        </div>
+
+        <div class="relative order-1 lg:order-2 space-y-4">
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Txt0.png"
+              alt="Player Summary Card, Optional Player Details, Balance OVR & Play Style"
+              class="rounded-xl w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Txt1.png"
+              alt="Include Play Style, Play Initiator & Play Types 1 to 4 Selector"
+              class="rounded-xl w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Txt 1C: Tendencies Preview & Fetch Team Roster Modal (Txt2.png & Txt3.png) -->
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="relative space-y-4">
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Txt2.png"
+              alt="Textfile Generator Preview Tabs: Attributes, Badges (33) and Tendencies Breakdown"
+              class="rounded-xl w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Txt3.png"
+              alt="Fetch Team Roster Modal with Export Options, Game Year Age Calc & Generate Files"
+              class="rounded-xl w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-3xl font-bold mb-4">Tendency Breakdown &amp; Full-Team Batch Export</h4>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+            Inspect <strong>Attributes</strong>, <strong>Badges</strong>, and individual
+            <strong>Tendencies</strong>
+            (such as 3 Point Shots, Attack, Crossover, Drive the Lane, and Dunk) before exporting—or
+            open
+            <strong>Fetch Team Roster</strong> to batch-generate files for an entire squad.
+          </p>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Shot, drive & post frequencies from real NBA play-by-play data.
+              <span
+                ><strong>Per-Player Preview Tabs:</strong> Switch cleanly between Attributes,
+                Badges, and Tendencies before saving.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Drive-the-lane, post-up & shot-tendency breakdowns.
+              <span
+                ><strong>Fetch Team Roster Options:</strong> Batch-apply Position, Height &amp;
+                Weight, Years Pro, Birthday, Play Style/Types, Tendencies, Experimental Tendencies,
+                Game Year age math, and Balance OVR across every player on the team.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNCTION 2: ROSTER SAVE EDITOR (.ROS) -->
+  <section
+    id="ros-editor"
+    class="py-20 bg-gray-50 dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700/80"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
+      <div class="text-center max-w-3xl mx-auto">
+        <span
+          class="inline-block py-1 px-3 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold uppercase tracking-wider mb-3"
+        >
+          Function 2 • Direct .ROS Save File Patching
+        </span>
+        <h3 class="text-3xl sm:text-4xl font-extrabold mb-4">Roster Save Editor (.ROS)</h3>
+        <p class="text-lg text-gray-600 dark:text-gray-300">
+          Edit NBA 2K20 Mobile <strong>.ROS</strong> save files directly—sync single players or full
+          teams online, configure Kieru call-names, edit draft bio &amp; BodyHook proportions, and
+          save game-ready .ROS files.
+        </p>
+      </div>
+
+      <!-- Ros 2A: Slot Editor, Kieru Call-Names & BodyHook (Ros0.png) -->
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="relative">
+          <div
+            class="absolute inset-0 bg-emerald-500 rounded-3xl transform -rotate-2 scale-105 opacity-20 blur-xl"
+          ></div>
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Ros0.png"
+              alt="Roster Save Editor Slot View: Sync Online Player Into Slot, Kieru Call-Name Mod, Draft Bio & BodyHook Proportions"
+              class="rounded-xl w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-3xl font-bold mb-4">
+            Slot Sync, Kieru Call-Names &amp; BodyHook Proportions
+          </h4>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+            Search and sync real NBA players into any slot—even renamed or modded slots—while
+            choosing whether to overwrite or keep custom names and commentary audio.
+          </p>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span
+                ><strong>Sync Online Player Into Slot:</strong> Pull live ratings into a slot with
+                an <code>Overwrite Name &amp; Call-Name</code> toggle to protect custom roster names
+                and audio.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span
+                ><strong>Kieru Call-Name Mod &amp; Draft Metadata:</strong> Toggle
+                <code>Using Kieru Call-Name Mod</code>, set First/Last call-names, run
+                <code>Balance OVR</code>, and edit Contract, Years Pro, Draft Year, Draft Pick,
+                Cyberface ID, Portrait ID, Birthday, Height, and Weight.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span
+                ><strong>BodyHook Proportions (100 = Normal):</strong> Tune <code>Wingspan</code>,
+                <code>Body</code>, <code>Shorts</code>, <code>Head</code>, and <code>Hair</code> per
+                cyberface.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Ros 2B: Bio, BodyHook & Expandable Rating/Badge Sections (Ros1.png) -->
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="order-2 lg:order-1">
+          <h4 class="text-3xl font-bold mb-4">Vitals, BodyHook &amp; Expandable Rating Sections</h4>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+            Edit positions, jersey number, contract, draft info, cyberface/portrait IDs, birthday,
+            height, weight, and BodyHook proportions—then expand <strong>Attributes (32)</strong>,
+            <strong>Tendencies (58)</strong>, <strong>Play Style &amp; Play Types</strong>, or
+            <strong>Badges (44)</strong> whenever needed.
+          </p>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span
+                ><strong>Clean Accordion Drawers:</strong> Inspect and override 32 Attributes, 58
+                Tendencies, Play Style &amp; Play Types, and 44 Badges per player slot.</span
+              >
             </li>
           </ul>
         </div>
 
         <div class="relative order-1 lg:order-2">
-          <div class="absolute inset-0 bg-purple-500 rounded-3xl transform rotate-2 scale-105 opacity-20 blur-xl"></div>
           <div
-            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700">
-            <img src="/images/Untitled5.png" alt="Player Tendencies" class="rounded-xl w-full h-auto object-cover" />
+            class="absolute inset-0 bg-purple-500 rounded-3xl transform rotate-2 scale-105 opacity-20 blur-xl"
+          ></div>
+          <div
+            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Ros1.png"
+              alt="Roster Save Editor Vitals, BodyHook Proportions and Collapsible Attributes, Tendencies, Play Style & Badges"
+              class="rounded-xl w-full h-auto object-cover"
+            />
           </div>
         </div>
       </div>
 
-      <!-- Feature 1: Team Export -->
+      <!-- Ros 2C: Team & Free Agent Counts + Full Team Online Sync & Sorting (Ros2.png & Ros3.png) -->
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-        <div class="relative">
-          <div class="absolute inset-0 bg-indigo-500 rounded-3xl transform -rotate-2 scale-105 opacity-20 blur-xl">
+        <div class="relative grid grid-cols-2 gap-3 max-w-lg mx-auto w-full">
+          <div
+            class="relative bg-white dark:bg-gray-800 p-1.5 rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Ros2.png"
+              alt="Roster Save Editor Team Selector with All Teams, Free Agents and Per-Team Slot Counts"
+              class="rounded-xl w-full max-h-72 object-contain mx-auto"
+            />
           </div>
           <div
-            class="relative bg-white dark:bg-gray-800 p-2 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700">
-            <img src="/images/Untitled3.png" alt="Team Roster Export" class="rounded-xl w-full h-auto object-cover" />
+            class="relative bg-white dark:bg-gray-800 p-1.5 rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700"
+          >
+            <img
+              src="/images/Ros3.png"
+              alt="Roster Save Editor Update Full Team Online Button, Search Bar and OVR, A-Z, Jersey and CF ID Sort"
+              class="rounded-xl w-full max-h-72 object-contain mx-auto"
+            />
           </div>
         </div>
 
         <div>
-          <div
-            class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-indigo-100 dark:bg-indigo-900/50 mb-6">
-            <svg class="w-6 h-6 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-            </svg>
-          </div>
-          <h3 class="text-3xl font-bold mb-4">Auto Play Style & Roles</h3>
+          <h4 class="text-3xl font-bold mb-4">
+            Live Roster Counts, Full Team Online Sync &amp; Sorting
+          </h4>
           <p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-            Our algorithm automatically assigns the perfect Play Style, Initiator, and all 4 Play Types based on the
-            player's real-world stats and position. No more generic defaults.
+            Browse <strong>All Teams</strong>, <strong>Free Agents</strong>, and individual rosters
+            with live player counts, run <strong>Update Full Team Online</strong>, search by
+            name/team/slot/position, and sort by <strong>OVR ↓</strong>, <strong>A–Z</strong>,
+            <strong># Jersey</strong>, or <strong>CF ID</strong>.
           </p>
-          <ul class="space-y-3">
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+          <ul class="space-y-3 text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Auto-fills Play Initiator & Play Types
+              <span
+                ><strong>Live Slot Counts:</strong> Track exact player counts across All Teams, Free
+                Agents, and every team roster.</span
+              >
             </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              Playstyle-matching attributes and tendencies
-            </li>
-            <li class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-              <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
-                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
-              </svg>
-              Fully editable overrides for custom builds
+              <span
+                ><strong>Batch Sync, Search &amp; Sort:</strong> Sync an entire team online in one
+                tap, search slots quickly, and sort by OVR, A–Z, Jersey #, or CF ID.</span
+              >
             </li>
           </ul>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FEATURES SECTION -->
-  <section id="features" class="py-16 bg-white dark:bg-gray-800/50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h3 class="text-3xl font-bold mb-4">Why Use Drenz Updater?</h3>
-        <p class="text-gray-600 dark:text-gray-400">Manual player editing takes hours. We automate the entire process so
-          you can spend more time playing.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700">
-          <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-900/50 rounded-xl flex items-center justify-center mb-6">
-            <svg class="w-6 h-6 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor"
-              viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <h4 class="text-xl font-bold mb-2">1-Click Team Export</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Generate .txt files for an entire 15-man roster in under
-            10 seconds. No more manual editing per teams. Just export and import in-game.</p>
-        </div>
-
-        <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700">
-          <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-900/50 rounded-xl flex items-center justify-center mb-6">
-            <svg class="w-6 h-6 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor"
-              viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-            </svg>
-          </div>
-          <h4 class="text-xl font-bold mb-2">Real Player Tendencies</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">We pull live stats to generate accurate Shot Tendencies,
-            Drive Tendencies, and more. No generic tendencies.</p>
-        </div>
-
-        <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700">
-          <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-900/50 rounded-xl flex items-center justify-center mb-6">
-            <svg class="w-6 h-6 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-            </svg>
-          </div>
-          <h4 class="text-xl font-bold mb-2">Auto Playstyle & Play Types</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">The app automatically assigns the perfect Play Style, Play
-            Initiator, and all 4 Play Types based on the player's real-world stats.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS SECTION -->
-  <section class="py-16 bg-gray-50 dark:bg-gray-800/50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <h3 class="text-3xl font-bold mb-4">How It Works</h3>
-        <p class="text-gray-600 dark:text-gray-400">From our database to your game in 3 easy steps.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8 text-center relative">
-        <div class="relative z-10">
-          <div
-            class="w-16 h-16 mx-auto bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 shadow-lg">
-            1</div>
-          <h4 class="text-xl font-bold mb-2">Search & Export</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Enter a player name or fetch a full team roster. Hit
-            generate to download your .txt files.</p>
-        </div>
-        <div class="relative z-10">
-          <div
-            class="w-16 h-16 mx-auto bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 shadow-lg">
-            2</div>
-          <h4 class="text-xl font-bold mb-2">Open Mod Menu/Game Guardian</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Load NBA 2K20 on your Android device, open Mod Menu/Game
-            Guardian, and run the script.</p>
-        </div>
-        <div class="relative z-10">
-          <div
-            class="w-16 h-16 mx-auto bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 shadow-lg">
-            3</div>
-          <h4 class="text-xl font-bold mb-2">Import the .txt</h4>
-          <p class="text-gray-600 dark:text-gray-400 text-sm">Select the generated file in Mod Menu/Game Guardian. Your
-            player's attributes and badges are instantly updated.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- PRICING / CTA SECTION -->
-  <section id="pricing" class="py-20 bg-gray-50 dark:bg-gray-900">
+  <section id="pricing" class="py-20 bg-white dark:bg-gray-800/40">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Choose Your Plan</h2>
-      <p class="text-lg text-gray-600 dark:text-gray-300 mb-12">Stop wasting hours manually editing. Choose the plan
-        that fits your roster needs.</p>
+      <p class="text-lg text-gray-600 dark:text-gray-300 mb-12">
+        Stop wasting hours manually editing. Choose the plan that fits your roster needs.
+      </p>
 
       <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto items-center">
-
         <!-- STARTER TIER (₱70) -->
         <div
-          class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-3xl p-6 shadow-lg flex flex-col h-full">
+          class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-3xl p-6 shadow-lg flex flex-col h-full"
+        >
           <h3 class="text-xl font-bold mb-1">Starter Pack</h3>
-          <p class="text-gray-500 dark:text-gray-400 mb-4 text-xs">Perfect for updating a single team.</p>
+          <p class="text-gray-500 dark:text-gray-400 mb-4 text-xs">
+            Perfect for updating a single team.
+          </p>
           <div class="text-4xl font-extrabold mb-2">₱70</div>
           <p class="text-sm font-semibold text-gray-500 mb-6">One-Time Payment</p>
 
           <ul class="text-left space-y-3 mb-6 text-gray-600 dark:text-gray-300 flex-1 text-sm">
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               <span><strong>15 Player</strong> Exports (Any Team)</span>
             </li>
-			<li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-2">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white">Limited Team Roster Exports (Any Team)</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                >Limited Team Roster Exports (Any Team)</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               <span><strong>Current Era Support</strong> (2K27)</span>
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span>Attributes & Badges only</span>
+              <span>Attributes &amp; Badges only</span>
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white">Support 2K27 and 2K26 Roster</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                >Support 2K27 and 2K26 Roster</span
+              >
             </li>
           </ul>
 
-          <!-- Footnote -->
           <p class="text-[11px] text-gray-500 dark:text-gray-400 mb-4 text-left italic">
-            * Does not include Unlimited Exports and All-Era.
+            * Does not include Unlimited Exports, Direct .ROS Online Sync, or All-Era.
           </p>
 
-          <a href="https://www.facebook.com/drenzawe02" target="_blank"
-            class="block w-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white font-bold py-3 rounded-xl transition hover:bg-gray-200 dark:hover:bg-gray-600 border border-gray-300 dark:border-gray-600 text-sm">
+          <a
+            href="https://www.facebook.com/drenzawe02"
+            target="_blank"
+            class="block w-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white font-bold py-3 rounded-xl transition hover:bg-gray-200 dark:hover:bg-gray-600 border border-gray-300 dark:border-gray-600 text-sm"
+          >
             Buy Starter Pack
           </a>
         </div>
 
         <!-- PREMIUM TIER (Highlighted - Middle) -->
         <div
-          class="bg-white dark:bg-gray-800 border-2 border-indigo-500 rounded-3xl p-6 shadow-2xl relative flex flex-col h-full md:scale-105 z-10">
+          class="bg-gray-50 dark:bg-gray-800 border-2 border-indigo-500 rounded-3xl p-6 shadow-2xl relative flex flex-col h-full md:scale-105 z-10"
+        >
           <div
-            class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-indigo-500 text-white px-4 py-1 rounded-full text-xs font-bold tracking-wide shadow-md whitespace-nowrap">
-            BEST VALUE
+            class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-indigo-500 text-white px-4 py-1 rounded-full text-xs font-bold tracking-wide shadow-md whitespace-nowrap"
+          >
+            BEST VALUE • FULL .ROS + .TXT ACCESS
           </div>
 
           <h3 class="text-xl font-bold mb-1 text-indigo-600 dark:text-indigo-400">Premium</h3>
-          <p class="text-gray-500 dark:text-gray-400 mb-4 text-xs">For serious roster creators & modders.</p>
-          <div class="text-5xl font-extrabold mb-2">₱300<span class="text-lg text-gray-500 font-normal">/mo</span></div>
-          <p class="text-sm font-semibold text-green-600 dark:text-green-400 mb-6">First Month Starter Pack</p>
+          <p class="text-gray-500 dark:text-gray-400 mb-4 text-xs">
+            For serious roster creators &amp; modders.
+          </p>
+          <div class="text-5xl font-extrabold mb-2">
+            ₱300<span class="text-lg text-gray-500 font-normal">/mo</span>
+          </div>
+          <p class="text-sm font-semibold text-green-600 dark:text-green-400 mb-6">
+            First Month Starter Pack
+          </p>
 
           <ul class="text-left space-y-3 mb-8 text-gray-600 dark:text-gray-300 flex-1 text-sm">
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white"><strong>UNLIMITED</strong> Player Exports</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>Full Direct .ROS Save Editor</strong> &amp; Online Sync</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white"><strong>UNLIMITED</strong> Team Roster Exports</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>UNLIMITED</strong> Player &amp; Team Roster Exports</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white"><strong>Auto-Tendencies</strong> (Live
-                Stats)</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>Auto-Tendencies</strong> (Live NBA Stats + Rookie Curves)</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white"><strong>Auto Play Style, Types and
-                  Initation</strong></span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>Auto Play Style, Types &amp; Initiation</strong></span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white"><strong>Support For All Eras</strong> (Current,
-                Classic, All-time)</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>Kieru Call-Names, Draft Bio &amp; BodyHook</strong> Support</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white">2026 Mod Date Support</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                ><strong>All Eras &amp; Live Team/Free Agent Counts</strong></span
+              >
             </li>
           </ul>
 
-          <a href="https://www.facebook.com/drenzawe02" target="_blank"
-            class="block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-indigo-500/30 text-sm">
+          <a
+            href="https://www.facebook.com/drenzawe02"
+            target="_blank"
+            class="block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-indigo-500/30 text-sm"
+          >
             Buy Premium via GCash
           </a>
 
           <div
-            class="mt-3 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-lg p-2">
+            class="mt-3 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-lg p-2"
+          >
             <p
-              class="text-[10px] text-green-700 dark:text-green-300 font-semibold text-center flex items-center justify-center gap-1">
+              class="text-[10px] text-green-700 dark:text-green-300 font-semibold text-center flex items-center justify-center gap-1"
+            >
               <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+                <path
+                  fill-rule="evenodd"
                   d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               Renews at ₱100/mo.
             </p>
@@ -511,62 +879,100 @@
 
         <!-- BASIC MONTHLY TIER (₱150) -->
         <div
-          class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-3xl p-6 shadow-lg flex flex-col h-full">
+          class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-3xl p-6 shadow-lg flex flex-col h-full"
+        >
           <h3 class="text-xl font-bold mb-1">Basic</h3>
           <p class="text-gray-500 dark:text-gray-400 mb-4 text-xs">For casual manual updates.</p>
-          <div class="text-4xl font-extrabold mb-2">₱150<span class="text-lg text-gray-500 font-normal">/mo</span></div>
+          <div class="text-4xl font-extrabold mb-2">
+            ₱150<span class="text-lg text-gray-500 font-normal">/mo</span>
+          </div>
           <p class="text-sm font-semibold text-gray-500 mb-6">First Month</p>
 
           <ul class="text-left space-y-3 mb-6 text-gray-600 dark:text-gray-300 flex-1 text-sm">
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               <span><strong>Unlimited</strong> Manual Exports</span>
             </li>
-			<li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+            <li class="flex items-start gap-2">
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span class="font-semibold text-gray-900 dark:text-white">Limited Team Roster Exports (Any Team)</span>
+              <span class="font-semibold text-gray-900 dark:text-white"
+                >Limited Team Roster Exports (Any Team)</span
+              >
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               <span>2019 Default Date</span>
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
               <span class="font-semibold text-gray-900 dark:text-white">All Era Support</span>
             </li>
             <li class="flex items-start gap-2">
-              <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
+              <svg
+                class="w-5 h-5 text-green-500 shrink-0 mt-0.5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
                   d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                  clip-rule="evenodd" />
+                  clip-rule="evenodd"
+                />
               </svg>
-              <span>Attributes & Badges only</span>
+              <span>Attributes &amp; Badges only</span>
             </li>
           </ul>
 
-          <!-- Footnote -->
           <p class="text-[11px] text-gray-500 dark:text-gray-400 mb-4 text-left italic">
-            * Does not include Unlimited Team Roster fetch, Auto-Tendencies, Auto Play Style or 2026 Date Support.
+            * Does not include Unlimited Team Roster fetch, Direct .ROS Online Sync,
+            Auto-Tendencies, Auto Play Style or 2026 Date Support.
           </p>
 
-          <a href="https://www.facebook.com/drenzawe02" target="_blank"
-            class="block w-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white font-bold py-3 rounded-xl transition hover:bg-gray-200 dark:hover:bg-gray-600 border border-gray-300 dark:border-gray-600 text-sm">
+          <a
+            href="https://www.facebook.com/drenzawe02"
+            target="_blank"
+            class="block w-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white font-bold py-3 rounded-xl transition hover:bg-gray-200 dark:hover:bg-gray-600 border border-gray-300 dark:border-gray-600 text-sm"
+          >
             Buy Basic
           </a>
 
@@ -574,14 +980,12 @@
             <p class="text-xs text-gray-500 text-center">Renews at ₱50/month after first month.</p>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="bg-gray-900 text-gray-400 py-12 text-center text-sm">
-    <p>&copy; {{ currentYear }} Drenz NBA2K Updater. All rights reserved.</p>
+    <p>&copy; {{ currentYear }} Drenz NBA2K Player Updater (v3.1.5). All rights reserved.</p>
   </footer>
-
 </div>
